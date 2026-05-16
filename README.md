@@ -105,7 +105,7 @@ g++ -std=c++11 -Wall -o jahinova jahin.cpp
 # Run the Program
 
 ```bash
-./jahinova
+./jahin
 ```
 
 ---
